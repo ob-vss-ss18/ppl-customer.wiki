@@ -10,8 +10,3 @@ Nun könnt ihr es auf git pushen und Heroku kann es dann auch bauen. Desweiteren
 
 
 -- sollte der Befehl godep nach dem runterladen nicht funktionieren einfach mal mit '$GOPATH/bin/godep' probieren
-
-<<<<<<< HEAD
-TEST
-=======
->>>>>>> 098b88c73dd4c6d11702483f66fe996055492ec3

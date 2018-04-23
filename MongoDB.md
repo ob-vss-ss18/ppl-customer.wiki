@@ -17,10 +17,15 @@ Passwort des admin Accounts liegt unter heroku/settings/Config Variables/DB_ADMI
 # Verwendung der Datenbank
 
 Um die Datenbank Sinnvoll zu verwendet werden zwei tools benötigt:
+
 **mgo**
+
 docu: https://gopkg.in/mgo.v2
+
 Baut Kontakt zur Datenbank auf und kümmert sich um requests.
 
-**mgo/bson** 
+**mgo/bson**
+
 docu: https://gopkg.in/mgo.v2/bson
+
 Zusätzliches Hillfstool mit dem es erleichtert wird queries für die Datenbank zu schreiben
